@@ -1,0 +1,2 @@
+# MCXA34x_PAJ7620_MCUX
+I am use FRDM-MCXA346 and PAJ7620 module
